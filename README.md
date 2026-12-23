@@ -214,3 +214,6 @@ python testing/run.py -v -s -k test_windowed_file
 ```
 
 Modify `testing/run.py` if you only want to do some of these things.  The tests are rather slow, ~7 minutes to run (even though large file tests are disabled) and require accounts with every cloud provider.
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-H2 -->
